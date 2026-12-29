@@ -53,7 +53,7 @@
     <!-- Hero Section -->
     <header class="hero">
         <div class="badge-pill">
-            <span class="badge-dot"></span> v1.0.0 &bull; Pure Rust Backend &bull; Single Standalone .exe
+            <span class="badge-dot"></span> <span id="hero-version">Latest Release</span> &bull; Pure Rust Backend &bull; Single Standalone .exe
         </div>
         <h1>
             Ultra-Fast <span class="gradient-text">Nintendo Switch 1</span><br>
@@ -242,5 +242,16 @@
         </p>
     </footer>
 
+    <script>
+        fetch('https://api.github.com/repos/SPIN0ZAi/Switch-1-extractor/releases/latest')
+            .then(r => r.ok ? r.json() : null)
+            .then(d => {
+                if (d && d.tag_name) {
+                    const el = document.getElementById('hero-version');
+                    if (el) el.textContent = d.tag_name;
+                }
+            })
+            .catch(() => {});
+    </script>
 </body>
 </html>
