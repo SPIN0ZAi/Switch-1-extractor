@@ -6,7 +6,7 @@ target/
 
 # Node & Frontend
 node_modules/
-dist/assets/
+dist/
 dist_verify/
 dist_release/
 npm-debug.log*

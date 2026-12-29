@@ -1,0 +1,14 @@
+* text=auto
+
+# Keep GitHub's language statistics focused on the active Rust + TypeScript app
+legacy_python/** linguist-vendored
+docs/** linguist-documentation
+website/** linguist-documentation
+
+# Binary assets
+*.ico binary
+*.png binary
+*.gif binary
+*.webp binary
+*.jpg binary
+*.ttf binary

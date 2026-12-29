@@ -17,11 +17,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SPIN0ZAi/Switch-1-extractor/releases/latest"><img src="https://img.shields.io/badge/Release-Latest-00e5ff.svg?style=flat-square" alt="Release"></a>
+  <a href="https://github.com/SPIN0ZAi/Switch-1-extractor/releases/latest"><img src="https://img.shields.io/github/v/release/SPIN0ZAi/Switch-1-extractor?style=flat-square&color=00e5ff&label=Release" alt="Latest Release"></a>
+  <a href="https://github.com/SPIN0ZAi/Switch-1-extractor/releases"><img src="https://img.shields.io/github/downloads/SPIN0ZAi/Switch-1-extractor/total?style=flat-square&color=ff3b53&label=Downloads" alt="Total Downloads"></a>
+  <a href="https://github.com/SPIN0ZAi/Switch-1-extractor/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/SPIN0ZAi/Switch-1-extractor/ci.yml?branch=main&style=flat-square&label=CI" alt="CI Status"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg?style=flat-square" alt="License"></a>
-  <a href="https://www.rust-lang.org"><img src="https://img.shields.io/badge/Rust-100%25-orange.svg?style=flat-square" alt="Rust"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Platform-Windows%20x64-0078D6.svg?style=flat-square" alt="Platform"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Tests-8%20Passing-success.svg?style=flat-square" alt="Tests"></a>
+  <img src="https://img.shields.io/badge/Platform-Windows%20x64-0078D6.svg?style=flat-square" alt="Platform">
 </p>
 
 ---
@@ -151,6 +151,19 @@ switch-extractor/
 ├── README.md                 # Project documentation
 └── LICENSE                   # MIT License
 ```
+
+---
+
+## 🔁 Need Nintendo Switch 1 & 2 `.nup` Archives?
+
+Check out the companion tool **[nup-extractor](https://github.com/SPIN0ZAi/nup-extractor)** — a native Windows &amp; Linux Rust utility to inspect, verify, pack, and extract `.nup` containers (14,500+ downloads).
+
+---
+
+## 🗺️ Roadmap
+
+- **Linux x64 Builds**: Core engine is already cross-platform; upcoming work wires Linux binary packaging and cross-platform updater asset matching in `src-tauri/src/commands.rs`.
+- **Golden Fixture Tests**: Synthetic clean-room PFS0/HFS0/RomFS container fixtures for CI regression coverage.
 
 ---
 
